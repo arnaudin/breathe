@@ -4,8 +4,8 @@
     {
       "name": "breathe",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "/Users/ryanarnaudin/Documents/Claude/breathe"],
-      "port": 8765
+      "runtimeArgs": ["-m", "http.server", "8148", "--bind", "127.0.0.1", "--directory", "/Users/ryanarnaudin/Documents/Claude/breathe"],
+      "port": 8148
     }
   ]
 }
