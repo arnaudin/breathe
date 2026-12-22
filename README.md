@@ -1,7 +1,7 @@
 # Breathe
 
-A quiet breathing pacer: coherence breathing, box breathing, 4-7-8 breathing, and the
-Wim Hof method.
+A quiet breathing pacer: coherence breathing, box breathing, 4-7-8 breathing, the
+physiological sigh, and the Wim Hof method.
 
 **Live at [ryanarnaudin.com/sites/breathe/](https://ryanarnaudin.com/sites/breathe/)**
 
@@ -26,7 +26,8 @@ python3 -m http.server 8000
 
 ## What it does
 
-- **Four practices** (coherence, box, 4-7-8, and Wim Hof), each with its own controls.
+- **Five practices** (coherence, box, 4-7-8, sigh, and Wim Hof), each with its own
+  controls.
 - **A pacing orb** that grows on the inhale and shrinks on the exhale, ringed by a
   progress arc. The orb shifts color by phase: blue while breathing in, green
   while breathing out, sand while holding.
@@ -60,11 +61,13 @@ if you want the calming bias.
 | 5.5 · 5.5 | the default resonance rate |
 | 6 · 6 | five breaths a minute |
 | 4 · 6 | longer exhale |
+| 6 · 8 | longer exhale, slower; the usual ujjayi rhythm |
 | Custom | 1 to 20 seconds each side |
 
 ### Box
 
-Four equal sides: in, hold, out, hold. Presets run 3, 4, 5, and 6 seconds. Custom
+Four equal sides: in, hold, out, hold. Presets run 3, 4, 5, and 6 seconds,
+plus 4 · 4 · 4, a triangle that drops the empty hold. Custom
 takes all four numbers separately, and a hold set to zero is skipped entirely, so
 4 · 0 · 6 · 0 gives you a plain long-exhale pattern.
 
@@ -84,6 +87,13 @@ work up to eight.
 
 The pattern is fixed and the pace stretches the count, so the clock reads 4, 7,
 8 at every pace. Quick is there if the seven-count hold is too long at first.
+
+### Sigh
+
+The physiological sigh: in through the nose for 3 seconds, a short 0.8 second sip
+on top to fill the lungs, then a slow 7 second exhale through the mouth. The orb
+stops short of full on the first inhale and the sip takes it the rest of the way.
+The timing is fixed; you set the length, from 1 minute up to an hour.
 
 ### Wim Hof
 
